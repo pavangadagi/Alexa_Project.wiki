@@ -21,6 +21,8 @@ Welcome to the Alexa_Project wiki!
 
 ***Shreya:***
 
+***Any major Roadblocks for the Week:***
+
 ***### ### Deliverables for Review 1:***
 
 ***Pavan:***

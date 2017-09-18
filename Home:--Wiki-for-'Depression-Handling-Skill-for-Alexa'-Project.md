@@ -11,7 +11,9 @@ Welcome to the Alexa_Project wiki!
             To decide if 2nd method(skill using database and webpage) is optimal or not, 
             To research on alexa skill.
 
-**Shreya**:
+**Shreya**:To Search for datasets for , 
+            To decide if 2nd method(skill using database and webpage) is optimal or not, 
+            To research on alexa skill.
 
 ***### ### Plan of Action for the Week of 14/09-21/09:***
 
@@ -25,9 +27,12 @@ Welcome to the Alexa_Project wiki!
 
 ***### ### Deliverables for Review 1:***
 
-***Pavan:***
+***Pavan:*** part 1->explaining Alexa skill and our skill
 
 ***Shefali:*** part 3->Technologies used
                part 5->Work to be undertaken from Review 1 to Review 2.
+               Report
 
-***Shreya:***
+***Shreya:*** part 1-> Explaining Alexa and Echo
+              part 4-> work done before review 1
+
